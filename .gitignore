@@ -1,0 +1,21 @@
+# Local builds and runtime state
+.DS_Store
+__pycache__/
+*.pyc
+/checks
+bin/
+obj/
+*.app/
+*.log
+Library/
+UserSettings/
+DerivedData/
+xcuserdata/
+capture-artifacts/
+SpatialDesk-layout.json*
+.env*
+*.p8
+*.p12
+*.pem
+*.key
+*.mobileprovision
